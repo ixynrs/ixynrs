@@ -2,7 +2,7 @@
 
 **Full-stack developer** working with Laravel, Filament and Android with Kotlin
 
-![Full-stack developer, Laravel, Android with Kotlin](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=8B5CF6&vCenter=true&width=560&lines=Full-stack+developer;Laravel+%2B;Android+with+Kotlin;)
+![Full-stack developer, Laravel, Android with Kotlin](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=8B5CF6&vCenter=true&width=560&lines=Full-stack+developer;Laravel%2B;Android+with+Kotlin;)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ixynrs&label=Profile%20views&color=7C3AED&style=flat-square)  ![Open to collaboration](https://img.shields.io/badge/Open%20to-collaboration-0891B2?style=flat-square)
 
