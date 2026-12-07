@@ -12,7 +12,7 @@
 - 🧰 Most of my day is **Laravel + Filament**; lately a lot of **Kotlin**.
 - 🐧 Neovim for code, Obsidian for notes, PowerShell for the boring parts.
 - 💬 Ask me about **Laravel, Filament, PHP or Android**.
-- ⚡ Most of my commits land in private repos. I ship first, then open-source the good bits later.
+- ⚡ Most of my commits land in private repos.
 
 ## 🛠️ Languages and tools
 
