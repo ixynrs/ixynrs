@@ -1,6 +1,6 @@
 # Hi 👋, I'm Raffy
 
-**Full-stack developer** — Laravel · Filament · Android with Kotlin
+**Full-stack developer** working with Laravel, Filament and Android with Kotlin
 
 ![Full-stack developer, Laravel + Filament, Android with Kotlin, currently building dfa-slots-ph](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=8B5CF6&vCenter=true&width=560&lines=Full-stack+developer;Laravel+%2B+Filament;Android+with+Kotlin;Currently+building+dfa-slots-ph)
 
@@ -8,11 +8,11 @@
 
 ## 🔭 About me
 
-- 🔭 Currently building **[dfa-slots-ph](https://github.com/ixynrs/dfa-slots-ph)** — an Android app that watches DFA passport appointment slots, so you don't have to refresh the booking page for weeks.
+- 🔭 Currently building **[dfa-slots-ph](https://github.com/ixynrs/dfa-slots-ph)**, an Android app that watches DFA passport appointment slots, so you don't have to refresh the booking page for weeks.
 - 🧰 Most of my day is **Laravel + Filament**; lately a lot of **Kotlin**.
 - 🐧 Neovim for code, Obsidian for notes, PowerShell for the boring parts.
 - 💬 Ask me about **Laravel, Filament, PHP or Android**.
-- ⚡ Most of my commits land in private repos — I ship first, then open-source the good bits later.
+- ⚡ Most of my commits land in private repos. I ship first, then open-source the good bits later.
 
 ## 🛠️ Languages and tools
 
@@ -36,7 +36,7 @@
 
 ### [dfa-slots-ph](https://github.com/ixynrs/dfa-slots-ph)
 
-An Android app for checking **DFA passport appointment slots** in the Philippines — because nobody should have to refresh a booking page for weeks just to find an opening.
+An Android app for checking **DFA passport appointment slots** in the Philippines, because nobody should have to refresh a booking page for weeks just to find an opening.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square)
 
